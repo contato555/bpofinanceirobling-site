@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.bpofinanceirobling.com.br/</loc><lastmod>2026-12-06</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.bpofinanceirobling.com.br/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/o-que-e-bpo-financeiro/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/dre-no-bling/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/conciliacao-bancaria-no-bling/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/conciliacao-marketplaces-no-bling/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/fluxo-de-caixa-no-bling/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/contas-a-receber-e-cobranca-no-bling/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+<url><loc>https://www.bpofinanceirobling.com.br/conteudos/quanto-custa-bpo-financeiro/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
+</urlset>
