@@ -89,6 +89,16 @@ footer small{font-size:12px;color:#a9c4b6;line-height:1.6;display:block}
 <small>Parceiro Top Especialista Bling · Site independente, não é um canal oficial do Bling.<br>© 2026 RP Consultoria e Comércio Ltda. Todos os direitos reservados.</small>
 </footer>
 <script>
+(function(){
+  /* O formulário (Apps Script) informa a própria altura: o iframe cresce junto e a página rola como uma só */
+  var fr=document.querySelector('iframe.form');
+  window.addEventListener('message',function(e){
+    if(!/^https:\/\/([a-z0-9-]+\.)*(googleusercontent\.com|script\.google\.com)$/.test(e.origin))return;
+    var d=e.data||{};
+    if(typeof d.bpoAltura==='number'&&d.bpoAltura>200){fr.style.height=d.bpoAltura+'px';fr.style.minHeight='0';fr.setAttribute('scrolling','no')}
+    if(typeof d.bpoRolar==='number'){window.scrollTo({top:fr.getBoundingClientRect().top+window.pageYOffset+d.bpoRolar,behavior:'smooth'})}
+  });
+})();
 document.getElementById('waRodape').addEventListener('click',function(){gtag('event','whatsapp_click',{local:'rodape'})});
 </script>
 </body>
