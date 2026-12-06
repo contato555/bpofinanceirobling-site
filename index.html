@@ -82,65 +82,14 @@ footer small{font-size:12px;color:#a9c4b6;line-height:1.6;display:block}
 <p>Alameda Santos, 200 · São Paulo/SP · CEP 01418-000</p>
 <p>Atendimento remoto em todo o Brasil</p>
 <hr>
-<p>WhatsApp e telefone: <a id="waRodape" href="https://wa.me/5511934891544?text=Ol%C3%A1%20Rodrigo!%20Vim%20pelo%20site%20BPO%20Financeiro%20no%20Bling.%0A%0A%5BSITE%20BPO%20FINANCEIRO%20-%20RODAP%C3%89%5D" target="_blank" rel="noopener">+55 11 93489-1544</a></p>
+<p>WhatsApp e telefone: <a id="waRodape" href="https://wa.me/5511934891544?text=%5BBPO%20FINANCEIRO%20-%20SITE%5D%20Ol%C3%A1%21%20Vim%20pelo%20site%20BPO%20Financeiro%20no%20Bling%20e%20quero%20falar%20sobre%20BPO%20financeiro%20para%20a%20minha%20empresa." target="_blank" rel="noopener">+55 11 93489-1544</a></p>
 <p>E-mail: <a href="mailto:contato@blingespecialista.com">contato@blingespecialista.com</a></p>
 <p>Outros sites: <a href="https://www.blingespecialista.com/">Bling Especialista</a> · <a href="https://www.rpauditoriafiscal.com.br/">RP Fiscal</a></p>
 <hr>
 <small>Parceiro Top Especialista Bling · Site independente, não é um canal oficial do Bling.<br>© 2026 RP Consultoria e Comércio Ltda. Todos os direitos reservados.</small>
 </footer>
 <script>
-(function(){
-  var WA='5511934891544';
-  function detecta(){
-    var q=new URLSearchParams(location.search),r='';
-    var src=q.get('utm_source'),med=q.get('utm_medium'),camp=q.get('utm_campaign');
-    if(q.get('gclid')||q.get('gbraid')||q.get('wbraid'))r='Google Ads';
-    else if(q.get('fbclid'))r='Facebook/Instagram (link)';
-    else if(src)r=src+(med?' / '+med:'');
-    if(r&&camp)r+=' ('+camp+')';
-    if(!r&&document.referrer){
-      try{
-        var h=new URL(document.referrer).hostname.replace(/^www\./,'');
-        if(h!==location.hostname.replace(/^www\./,'')){
-          if(/(^|\.)google\./.test(h))r='Google (pesquisa)';
-          else if(/bing\.|duckduckgo|yahoo\./.test(h))r='Pesquisa ('+h+')';
-          else if(/instagram/.test(h))r='Instagram';
-          else if(/facebook|fb\.com|^m\.me/.test(h))r='Facebook';
-          else if(/linkedin|lnkd/.test(h))r='LinkedIn';
-          else if(/youtube|youtu\.be/.test(h))r='YouTube';
-          else if(/whatsapp|wa\.me/.test(h))r='WhatsApp';
-          else if(/chatgpt|openai|perplexity|claude\.ai|gemini/.test(h))r='IA ('+h+')';
-          else r='Site '+h;
-        }
-      }catch(e){}
-    }
-    return r;
-  }
-  var origem=detecta();
-  try{
-    if(origem)localStorage.setItem('rp_origem',origem);
-    else origem=localStorage.getItem('rp_origem')||'';
-  }catch(e){}
-  if(!origem)origem='Direto (digitou o endereço ou link salvo)';
-  window.RP_ORIGEM=origem;
-  // envia a origem para o formulário
-  var fr=document.querySelector('iframe.form');
-  if(fr)fr.src=fr.getAttribute('src').split('?')[0]+'?origem='+encodeURIComponent(origem.slice(0,80));
-  // WhatsApp do rodapé com etiqueta e origem
-  var a=document.getElementById('waRodape');
-  if(a){
-    a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Olá Rodrigo! Vim pelo site BPO Financeiro no Bling.\n\n[SITE BPO FINANCEIRO - RODAPÉ] Origem: '+origem);
-    a.addEventListener('click',function(){gtag('event','whatsapp_click',{local:'rodape',origem:origem})});
-  }
-  // eventos vindos do formulário (Apps Script)
-  window.addEventListener('message',function(e){
-    var d=e.data;
-    if(!d||d.rpbpo!==1||typeof d.ev!=='string')return;
-    if(!/(googleusercontent|google)\.com$/.test((function(){try{return new URL(e.origin).hostname}catch(x){return ''}})()))return;
-    var p={origem:origem};var x=d.extra||{};for(var k in x)if(Object.prototype.hasOwnProperty.call(x,k))p[k]=String(x[k]).slice(0,100);
-    gtag('event',d.ev.slice(0,40),p);
-  });
-})();
+document.getElementById('waRodape').addEventListener('click',function(){gtag('event','whatsapp_click',{local:'rodape'})});
 </script>
 </body>
 </html>
